@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SongPlayer</string>
+    <string name="default_time">00:00 / 00:00</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="song_player">SongPlayer</string>
+    <string name="time_format">%1$s / %2$s</string> <!-- ADD THIS LINE -->
+</resources>
